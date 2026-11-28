@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Line Shield Escape</title>
+    <!--
+      YouTube Playables Deployment Note:
+      When packaging the final production ZIP for YouTube Playables certification,
+      uncomment the official host SDK script tag FIRST inside <head> (before any game script):
+      <script src="https://www.youtube.com/game_api/v1"></script>
+      Locally, ytBridge.ts automatically runs in sandbox mock mode with zero external requests.
+    -->
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <canvas id="game-canvas" aria-label="Line Shield Escape physics puzzle playfield"></canvas>
+      <div id="hud-root" class="hud-layer"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

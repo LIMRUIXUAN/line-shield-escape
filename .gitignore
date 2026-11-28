@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.zip
+
+# Local workspace agent configs
+.agents/
+skills-lock.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
